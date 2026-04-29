@@ -8,6 +8,7 @@ from pages.playwright_cart_page import PlaywrightCartPage
 def test_invalid_input_login_wrong_credentials(page):
     """
     Category: Invalid input
+    Area 1 from ex 1
     """
     # Arrange
     home = PlaywrightHomePage(page)
@@ -34,6 +35,7 @@ def test_invalid_input_login_wrong_credentials(page):
 def test_boundary_edge_empty_signup_fields(page):
     """
     Category: Boundary / edge
+    Area 11 from ex 1
     """
     # Arrange
     home = PlaywrightHomePage(page)
@@ -58,6 +60,7 @@ def test_boundary_edge_empty_signup_fields(page):
 def test_equivalence_class_invalid_contact_email_still_sends_message(page):
     """
     Category: Equivalence class
+    Area 3 from ex 1
     """
     # Arrange
     home = PlaywrightHomePage(page)
@@ -66,7 +69,7 @@ def test_equivalence_class_invalid_contact_email_still_sends_message(page):
     home.open()
     home.open_contact()
 
-    # Fill the invalid equivalence class value before screenshot
+    # Fill the invalid email equivalence class value before screenshot
     page.locator("#recipient-email").fill("not-an-email")
     page.locator("#recipient-name").fill("QA Tester")
     page.locator("#message-text").fill(
@@ -78,8 +81,7 @@ def test_equivalence_class_invalid_contact_email_still_sends_message(page):
 
     # Act
     alert_message = home.click_and_accept_alert(
-        lambda: page.locator("#exampleModal button.btn-primary").click(),
-        "screenshots/03_equivalence_class.png",
+        lambda: page.locator("#exampleModal button.btn-primary").click()
     )
 
     # Assert
@@ -89,6 +91,7 @@ def test_equivalence_class_invalid_contact_email_still_sends_message(page):
 def test_exception_handling_remove_product_from_empty_cart(page):
     """
     Category: Exception handling
+    Area 10 from ex 1
     """
     # Arrange
     home = PlaywrightHomePage(page)
@@ -113,6 +116,7 @@ def test_exception_handling_remove_product_from_empty_cart(page):
 def test_business_logic_checkout_requires_name_and_credit_card(page):
     """
     Category: Business logic
+    Area 9 from ex 1
     """
     # Arrange
     home = PlaywrightHomePage(page)
