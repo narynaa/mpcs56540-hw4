@@ -7,6 +7,7 @@ Chosen language: Python
 - Install the following required packages: `pip3 install pytest selenium playwright pytest-playwright webdriver-manager`
 
 ## Repository layout
+- `Assignment 4.pdf`: my reflection report
 - `/reports`: my ex 1 report
 - `/screenshots`: my ex2 screenshots
 - `/tests`: selenium and playwright tests in separate sub directories
